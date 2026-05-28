@@ -4,12 +4,14 @@ import jakarta.persistence.*;
 import java.util.Date;
 
 @Entity
+@Table(name = "purchases")
 public class Purchase {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
+    @Column(name = "book_id")
     private int book_id;
 
     @Temporal(TemporalType.TIMESTAMP)
